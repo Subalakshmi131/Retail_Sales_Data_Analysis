@@ -62,4 +62,4 @@ Retail_Sales_Analysis/
 This project demonstrates how Python libraries can be used to analyze real-world retail sales data, create visualizations, and extract meaningful business insights.
 
 ## Author
-Data Analytics Project – Beginner Level
+subalakshmi
